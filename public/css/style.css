@@ -59,3 +59,10 @@ nav .m{display:none}
 @media(max-width:700px){nav{position:fixed;left:0;right:0;bottom:0;z-index:5;background:var(--son);border-top:3px solid var(--vang);justify-content:space-around;padding-bottom:env(safe-area-inset-bottom)}
 nav button{flex:1;padding:12px 2px;font-size:13px}nav .d{display:none}nav .m{display:block}header{padding-bottom:6px}main{padding-bottom:110px}#toast{bottom:80px}}
 #gate{width:min(360px,92vw)}#gate input{margin:6px 0 10px}
+/* chừa chỗ cho huy hiệu "Powered by Netlify" */
+@media(max-width:700px){
+  nav{padding-bottom:calc(68px + env(safe-area-inset-bottom))}
+  main{padding-bottom:180px}
+  #toast{bottom:150px}
+  dialog{max-height:calc(100vh - 160px);max-height:calc(100dvh - 160px)}
+}
