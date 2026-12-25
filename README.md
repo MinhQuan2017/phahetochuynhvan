@@ -43,3 +43,4 @@ Bản Claude: Quản trị > Tải bản sao lưu. Bản Netlify: Quản trị >
 - Trang tự cập nhật dữ liệu mỗi phút.
 - Nên tải bản sao lưu định kỳ.
 - Đổi ADMIN_PASSWORD (rồi deploy lại) sẽ đăng xuất mọi máy.
+
